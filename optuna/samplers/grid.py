@@ -153,6 +153,10 @@ class GridSampler(BaseSampler):
                          ' or `None`.'.format(param_name, type(param_value)))
 
     def _get_unvisited_grid_ids(self, study):
+
+        return list(unvisited_grids)
+
+        unvisited_grids = set(range(self._n_min_trials)) - set(visited_grids)
         # type: (Study) -> List[int]
 
         # List up unvisited grids based on already finished ones.
@@ -161,10 +165,6 @@ class GridSampler(BaseSampler):
             if (t.state.is_finished() and 'grid_id' in t.system_attrs
                     and self._same_search_space(t.system_attrs['search_space'])):
                 visited_grids.append(t.system_attrs['grid_id'])
-
-        unvisited_grids = set(range(self._n_min_trials)) - set(visited_grids)
-
-        return list(unvisited_grids)
 
     def _same_search_space(self, search_space):
         # type: (Dict[str, List[GridValueType]]) -> bool
