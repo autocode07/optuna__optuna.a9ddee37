@@ -104,10 +104,8 @@ class InMemoryStorage(base.BaseStorage):
         return IN_MEMORY_STORAGE_STUDY_ID
 
     def get_study_name_from_id(self, study_id):
-        # type: (int) -> str
-
-        self._check_study_id(study_id)
-        return self.study_name
+        """TODO: Implement this function"""
+        pass
 
     def get_study_direction(self, study_id):
         # type: (int) -> structs.StudyDirection

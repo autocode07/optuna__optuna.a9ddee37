@@ -230,9 +230,8 @@ class TrialModel(BaseModel):
 
     @classmethod
     def all(cls, session):
-        # type: (orm.Session) -> List[TrialModel]
-
-        return session.query(cls).all()
+        """TODO: Implement this function"""
+        pass
 
     @classmethod
     def get_all_trial_ids_where_study(cls, study, session):

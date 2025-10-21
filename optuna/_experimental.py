@@ -47,12 +47,9 @@ def _make_func_spec_str(func: Callable[..., Any]) -> str:
     return name + str_args_description
 
 
-def _validate_version(version: str) -> None:
-
-    if not isinstance(version, str) or len(version.split('.')) != 3:
-        raise ValueError(
-            'Invalid version specification. Must follow `x.y.z` format but `{}` is given'.format(
-                version))
+def _validate_version(version: str) ->None:
+    """TODO: Implement this function"""
+    pass
 
 
 def experimental(version: str, name: str = None) -> Any:

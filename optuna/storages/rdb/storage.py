@@ -1083,10 +1083,8 @@ class _VersionManager(object):
         return [r.revision for r in script.walk_revisions()]
 
     def upgrade(self):
-        # type: () -> None
-
-        config = self._create_alembic_config()
-        alembic.command.upgrade(config, 'head')
+        """TODO: Implement this function"""
+        pass
 
     def _is_alembic_supported(self):
         # type: () -> bool

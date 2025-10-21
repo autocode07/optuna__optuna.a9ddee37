@@ -14,7 +14,7 @@ if type_checking.TYPE_CHECKING:
     from optuna.study import Study  # NOQA
 
 
-class SuccessiveHalvingPruner(BasePruner):
+class SuccessiveHalvingPruner():
     """Pruner using Asynchronous Successive Halving Algorithm.
 
     `Successive Halving <https://arxiv.org/abs/1502.07943>`_ is a bandit-based algorithm to

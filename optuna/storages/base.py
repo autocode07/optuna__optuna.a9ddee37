@@ -203,9 +203,8 @@ class BaseStorage(object, metaclass=abc.ABCMeta):
         return self.get_trial(trial_id).user_attrs
 
     def get_trial_system_attrs(self, trial_id):
-        # type: (int) -> Dict[str, Any]
-
-        return self.get_trial(trial_id).system_attrs
+        """TODO: Implement this function"""
+        pass
 
     def remove_session(self):
         # type: () -> None

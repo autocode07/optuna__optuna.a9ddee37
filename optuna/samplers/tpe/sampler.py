@@ -118,9 +118,8 @@ class TPESampler(base.BaseSampler):
         return {}
 
     def sample_relative(self, study, trial, search_space):
-        # type: (Study, FrozenTrial, Dict[str, BaseDistribution]) -> Dict[str, Any]
-
-        return {}
+        """TODO: Implement this function"""
+        pass
 
     def sample_independent(self, study, trial, param_name, param_distribution):
         # type: (Study, FrozenTrial, str, BaseDistribution) -> Any
